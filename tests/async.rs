@@ -1,3 +1,4 @@
+#![cfg(not(soong))]
 #![cfg(all(feature = "async", not(loom)))]
 
 use core::mem;
