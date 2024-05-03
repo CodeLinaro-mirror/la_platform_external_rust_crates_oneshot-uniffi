@@ -6,9 +6,6 @@
             "//external/rust/crates/uniffi_core"
         ]
     },
-    "extra_cfg": [
-        "soong"
-    ],
     "package": {
         "oneshot-uniffi": {
             "patch": "patches/Android.bp.patch",
