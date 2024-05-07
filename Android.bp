@@ -34,7 +34,6 @@ rust_library {
         "default",
         "std",
     ],
-    cfgs: ["soong"],
     apex_available: [
         "//apex_available:platform",
         "//apex_available:anyapex",
@@ -62,7 +61,6 @@ rust_test {
         "default",
         "std",
     ],
-    cfgs: ["soong"],
     rustlibs: [
         "libcriterion",
         "libtokio",
@@ -87,7 +85,6 @@ rust_test {
         "default",
         "std",
     ],
-    cfgs: ["soong"],
     rustlibs: [
         "libcriterion",
         "liboneshot_uniffi",
@@ -113,7 +110,6 @@ rust_test {
         "default",
         "std",
     ],
-    cfgs: ["soong"],
     rustlibs: [
         "libcriterion",
         "liboneshot_uniffi",
@@ -139,7 +135,6 @@ rust_test {
         "default",
         "std",
     ],
-    cfgs: ["soong"],
     rustlibs: [
         "libcriterion",
         "liboneshot_uniffi",
@@ -165,7 +160,6 @@ rust_test {
         "default",
         "std",
     ],
-    cfgs: ["soong"],
     rustlibs: [
         "libcriterion",
         "liboneshot_uniffi",
@@ -191,7 +185,6 @@ rust_test {
         "default",
         "std",
     ],
-    cfgs: ["soong"],
     rustlibs: [
         "libcriterion",
         "liboneshot_uniffi",
@@ -217,7 +210,6 @@ rust_test {
         "default",
         "std",
     ],
-    cfgs: ["soong"],
     rustlibs: [
         "libcriterion",
         "liboneshot_uniffi",
