@@ -27,7 +27,7 @@ rust_library {
     crate_name: "oneshot",
     cargo_env_compat: true,
     cargo_pkg_version: "0.1.6",
-    srcs: ["src/lib.rs"],
+    crate_root: "src/lib.rs",
     edition: "2021",
     features: [
         "async",
@@ -49,7 +49,7 @@ rust_test {
     crate_name: "oneshot_uniffi",
     cargo_env_compat: true,
     cargo_pkg_version: "0.1.6",
-    srcs: ["src/lib.rs"],
+    crate_root: "src/lib.rs",
     test_suites: ["general-tests"],
     auto_gen_config: true,
     test_options: {
@@ -73,7 +73,7 @@ rust_test {
     crate_name: "assert_mem",
     cargo_env_compat: true,
     cargo_pkg_version: "0.1.6",
-    srcs: ["tests/assert_mem.rs"],
+    crate_root: "tests/assert_mem.rs",
     test_suites: ["general-tests"],
     auto_gen_config: true,
     test_options: {
@@ -98,7 +98,7 @@ rust_test {
     crate_name: "async",
     cargo_env_compat: true,
     cargo_pkg_version: "0.1.6",
-    srcs: ["tests/async.rs"],
+    crate_root: "tests/async.rs",
     test_suites: ["general-tests"],
     auto_gen_config: true,
     test_options: {
@@ -123,7 +123,7 @@ rust_test {
     crate_name: "future",
     cargo_env_compat: true,
     cargo_pkg_version: "0.1.6",
-    srcs: ["tests/future.rs"],
+    crate_root: "tests/future.rs",
     test_suites: ["general-tests"],
     auto_gen_config: true,
     test_options: {
@@ -148,7 +148,7 @@ rust_test {
     crate_name: "loom",
     cargo_env_compat: true,
     cargo_pkg_version: "0.1.6",
-    srcs: ["tests/loom.rs"],
+    crate_root: "tests/loom.rs",
     test_suites: ["general-tests"],
     auto_gen_config: true,
     test_options: {
@@ -173,7 +173,7 @@ rust_test {
     crate_name: "raw",
     cargo_env_compat: true,
     cargo_pkg_version: "0.1.6",
-    srcs: ["tests/raw.rs"],
+    crate_root: "tests/raw.rs",
     test_suites: ["general-tests"],
     auto_gen_config: true,
     test_options: {
@@ -198,7 +198,7 @@ rust_test {
     crate_name: "sync",
     cargo_env_compat: true,
     cargo_pkg_version: "0.1.6",
-    srcs: ["tests/sync.rs"],
+    crate_root: "tests/sync.rs",
     test_suites: ["general-tests"],
     auto_gen_config: true,
     test_options: {
